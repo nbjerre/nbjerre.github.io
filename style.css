@@ -556,12 +556,3 @@ a {
         margin-bottom: 0.5em;
         break-inside: avoid;
     }
-
-/* Projekter */
-.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 40px; clear: both; }
-.project-card { text-align: left; background: #2b2e30; border-left: 3px solid #66cc99; padding: 18px; color: #9099a0; font-weight: 300; line-height: 1.5; }
-.project-card img { width: 100%; height: 150px; object-fit: cover; margin-bottom: 12px; background: #b0b8c0; }
-.project-card h4 { color: #fff; font-size: 1.05em; margin-bottom: 8px; font-weight: 400; }
-.project-card .tag { font-size: 0.7em; color: #66cc99; border: 1px solid #66cc99; padding: 1px 6px; margin-left: 6px; white-space: nowrap; vertical-align: middle; }
-.project-card p { margin-bottom: 10px; }
-.project-card .tech li { display: inline-block; font-size: 0.8em; background: #3d4144; color: #ddd; padding: 2px 8px; margin: 0 4px 4px 0; }
