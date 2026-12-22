@@ -18,13 +18,13 @@ small{color:#82d8dd}
 .layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:38px;padding:38px 0}
 aside nav{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto}
 .label{padding:8px 0 14px;color:var(--muted)}
-nav a{display:flex;align-items:baseline;gap:11px;text-decoration:none;color:var(--text);font-size:.87rem;font-weight:500;line-height:1.32;padding:10px 6px;border-top:1px solid var(--line)}
-nav a span{color:var(--accent);font-size:.75rem;font-variant-numeric:tabular-nums}
+nav a{display:flex;align-items:baseline;gap:11px;text-decoration:none;color:var(--text);font-size:.87rem;font-weight:500;line-height:1.32;padding:7px 4px;border-top:1px solid var(--line)}
+
 nav a:hover,nav a[aria-current]{background:var(--accent-soft);color:#14495b}
 main{display:grid;gap:20px;min-width:0}
 article,details{scroll-margin:20px;min-width:0}
 .card{padding:28px 32px;overflow-wrap:anywhere}
-.card h2{font-size:clamp(1.38rem,3vw,1.8rem);letter-spacing:-.035em;margin:8px 0 12px;line-height:1.22}
+article.card h3{font-size:clamp(1.38rem,3vw,1.8rem);letter-spacing:-.035em;margin:8px 0 12px;line-height:1.22}
 .meta{color:var(--accent);gap:10px;letter-spacing:.08em}
 .meta:before{content:"";width:20px;height:2px;background:currentColor}
 .chips{margin-top:20px;gap:6px}
@@ -45,3 +45,16 @@ nav a{font-size:.82rem;padding:10px 0;gap:7px}.wrap{padding:0 18px}.card{padding
 }
 @media(max-width:520px){.bar{gap:10px}.identity{font-size:.96rem}.identity img{width:38px;height:38px}.actions{width:100%;justify-content:space-between}.layout{padding-top:10px}.wrap{padding:0 14px}.card{padding:19px 16px}.actions a{padding:6px 0}nav a{overflow-wrap:anywhere}.intro{padding-top:8px}}
 @media print{aside,.actions,.foot,.intro svg{display:none}.layout,.intro,main{display:block}header,.intro p,small,header a{background:white;color:black}.card{break-inside:avoid}}
+nav h2{color:var(--accent);font-size:.92rem;line-height:1.35;padding:0 0 7px}
+nav section+section{margin-top:16px}
+.project-group{display:grid;gap:16px;min-width:0}
+.project-group>h2{font-size:1.3rem;letter-spacing:-.025em;color:var(--ink);display:flex;align-items:center;gap:14px}
+.project-group>h2:after{content:"";height:1px;flex:1;background:var(--line)}
+.project-group+.project-group{margin-top:12px}
+@media(max-width:850px){
+aside nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+nav section+section{margin-top:0}
+nav h2{font-size:.87rem}
+nav a{display:block;padding:9px 0;line-height:1.4}
+}
+@media(max-width:370px){aside nav{grid-template-columns:1fr}}

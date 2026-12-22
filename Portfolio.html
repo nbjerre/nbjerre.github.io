@@ -31,23 +31,33 @@
 <div class="layout">
 <aside><div class="label">Projects</div>
 <nav aria-label="Projects">
-<a href="#kartoffelappen"><span>01</span>Kartoffelappen</a>
-<a href="#agent"><span>02</span>AI Survival Agent</a>
-<a href="#sap"><span>03</span>SAP Business One</a>
-<a href="#wear-os"><span>04</span>Electricity prices on Wear OS</a>
-<a href="#budget"><span>05</span>Budget Dashboard</a>
-<a href="#madplan"><span>06</span>Meal planner</a>
-<a href="#home-assistant"><span>07</span>Smart home setup</a>
-<a href="#gift-grab"><span>08</span>Gift Grab</a>
-<a href="#space-viking"><span>09</span>Space Viking Attack</a>
-<a href="#eventyr"><span>10</span>Interactive storybook</a>
-<a href="#modelfly"><span>11</span>Model aircraft game</a>
-<a href="#video"><span>12</span>Video projects</a>
+<section><h2>AI and machine learning</h2>
+<a href="#kartoffelappen">Kartoffelappen</a>
+<a href="#agent">AI Survival Agent</a>
+</section>
+<section><h2>Apps and integrations</h2>
+<a href="#sap">SAP Business One</a>
+<a href="#wear-os">Electricity prices on Wear OS</a>
+<a href="#budget">Budget Dashboard</a>
+<a href="#madplan">Meal planner</a>
+</section>
+<section><h2>Automation</h2>
+<a href="#home-assistant">Smart home setup</a>
+<a href="#video">Video projects</a>
+</section>
+<section><h2>Games and stories</h2>
+<a href="#gift-grab">Gift Grab</a>
+<a href="#space-viking">Space Viking Attack</a>
+<a href="#modelfly">Model aircraft game</a>
+<a href="#eventyr">Interactive storybook</a>
+</section>
 </nav></aside>
 <main>
+<section class="project-group" aria-labelledby="group-0">
+<h2 id="group-0">AI and machine learning</h2>
 <article class="card" id="kartoffelappen">
 <div class="meta">01 / AI tooling</div>
-<h2>Kartoffelappen</h2>
+<h3>Kartoffelappen</h3>
 <p>I built a web app to manage tasks, conversations and Git across projects. I use it to work with Claude Code and Codex from my computer and phone.</p>
 <p>I reuse procedures as <strong>skills</strong> and run repeatable steps with scripts. A separate agent can review code against requirements without seeing the first agent’s reasoning. I also experiment with connecting agents to Godot and Blender through MCP.</p>
 <p class="note"><strong>Next experiment</strong> · Does a separate reviewer find more genuine bugs than self-review? I plan to compare defects found and token usage on the same tasks.</p>
@@ -56,16 +66,19 @@
 </article>
 <article class="card" id="agent">
 <div class="meta">02 / Elective project</div>
-<h2>AI Survival Agent</h2>
+<h3>AI Survival Agent</h3>
 <p>For an elective course, I trained a PyTorch neural network using Deep Q-Learning. My Godot game sends position, health and time over TCP, and the model chooses the next move.</p>
 <p>I rewarded survival time and penalised damage. A smaller penalty near walls encouraged the agent to leave corners. It reached <strong>30 minutes</strong> during training.</p>
 <p class="note"><strong>Next experiment</strong> · Does the wall penalty help? I plan to compare models trained with and without it over 100 new rounds each.</p>
 <ul class="chips"><li>Python</li><li>PyTorch</li><li>Godot</li><li>C#</li><li>TCP</li></ul>
 <div class="source"><a href="https://github.com/nbjerre/AI-Survival-Agent">Code and charts ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/Scenes/SocketServer.cs#L192-L212">TCP in C# ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L65-L96">Inputs ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L107-L188">Training ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L202-L280">Rewards ↗</a></div><div class="gallery"><img loading="lazy" src="https://github.com/user-attachments/assets/69384406-db86-4869-bc29-9a48f215ecd5" alt="Agent in the Godot game"></div>
 </article>
+</section>
+<section class="project-group" aria-labelledby="group-1">
+<h2 id="group-1">Apps and integrations</h2>
 <article class="card" id="sap">
 <div class="meta">03 / Graduation project</div>
-<h2>SAP Business One</h2>
+<h3>SAP Business One</h3>
 <p>I worked on moving a workflow from a VB.NET extension for Windows to the SAP web client. Users could create, schedule and print production orders from a sales order.</p>
 <p>A C# API gave SAPUI5 a single interface for order data from Service Layer, scheduling through a separate DI API application and merging reports into one PDF.</p>
 <ul class="chips"><li>C#</li><li>ASP.NET Core Web API</li><li>SAPUI5</li><li>SAP Service Layer</li></ul>
@@ -73,7 +86,7 @@
 </article>
 <article class="card" id="wear-os">
 <div class="meta">04 / Wear OS</div>
-<h2>Electricity prices on Wear OS</h2>
+<h3>Electricity prices on Wear OS</h3>
 <p>My OnePlus Watch 2 displays electricity prices including grid fees and taxes. The app schedules downloads every six hours. A local timeline updates the watch face hourly while cached prices are available.</p>
 <p>When the pricing service returned HTTP 429, I added a retry limit and used the server’s Retry-After value to calculate the delay.</p>
 <ul class="chips"><li>Kotlin</li><li>Wear OS</li><li>WorkManager</li><li>Energi Data Service</li></ul>
@@ -81,60 +94,67 @@
 </article>
 <article class="card" id="budget">
 <div class="meta">05 / Personal finance</div>
-<h2>Budget Dashboard</h2>
+<h3>Budget Dashboard</h3>
 <p>A local web app compares my budget with bank transactions, electricity use and solar production. I keep personal data out of Git.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
 
 </article>
 <article class="card" id="madplan">
 <div class="meta">06 / Web app</div>
-<h2>Meal planner</h2>
+<h3>Meal planner</h3>
 <p>The app builds a meal plan and shopping list from recipes and supermarket offers. Matching ingredients to discounts also means checking dates and minimum quantities.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
 
 </article>
+</section>
+<section class="project-group" aria-labelledby="group-2">
+<h2 id="group-2">Automation</h2>
 <article class="card" id="home-assistant">
 <div class="meta">07 / Automation</div>
-<h2>Smart home setup</h2>
+<h3>Smart home setup</h3>
 <p>I installed Home Assistant on a mini PC and set up a wall tablet with an interactive floor plan for lighting and heating. An automation manages tablet charging.</p>
 <ul class="chips"><li>Home Assistant</li><li>Debian</li><li>Docker Compose</li><li>YAML</li></ul>
 
 </article>
-<article class="card" id="gift-grab">
-<div class="meta">08 / Browser game</div>
-<h2>Gift Grab</h2>
-<p>A mobile browser game with dice, a hidden timer and a campaign against Santa. I used playtesting to adjust the difficulty across 18 parties.</p>
-<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-<div class="gallery"><img loading="lazy" src="billeder/gift-grab.png" alt="Gift Grab board and campaign"></div>
-</article>
-<article class="card" id="space-viking">
-<div class="meta">09 / Browser game</div>
-<h2>Space Viking Attack</h2>
-<p>A browser game with six planets, upgrades and saved progress. After testing in the browser, I prepared an Android project for testing on a physical device.</p>
-<ul class="chips"><li>JavaScript</li><li>Android</li></ul>
-
-</article>
-<article class="card" id="eventyr">
-<div class="meta">10 / Web app</div>
-<h2>Interactive storybook</h2>
-<p>Children choose equipment for a knight and shape the story. The tablet app supports Danish narration and works offline after installation.</p>
-<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-
-</article>
-<article class="card" id="modelfly">
-<div class="meta">11 / In development</div>
-<h2>Model aircraft game</h2>
-<p>I am building a 3D game about flying model aircraft indoors. I am tuning the controls so players can dodge enemies in tight spaces between pieces of furniture.</p>
-<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li></ul>
-
-</article>
 <details id="video" class="card">
-<summary>Video projects · Python &amp; FFmpeg</summary>
+<summary>08 / Video projects · Python &amp; FFmpeg</summary>
 <h3>GTA Clipper &amp; Social-kartoffel</h3>
 <p>The tool uses chat activity to select moments from Twitch, crops clips for vertical video and flags clips without confirmed permission for manual review.</p>
 <h3>8 Facts</h3>
 <p>I combine images, narration and subtitles into documentaries. A review page lets me check image licences and reuse finished segments after edits.</p>
 </details>
+</section>
+<section class="project-group" aria-labelledby="group-3">
+<h2 id="group-3">Games and stories</h2>
+<article class="card" id="gift-grab">
+<div class="meta">09 / Browser game</div>
+<h3>Gift Grab</h3>
+<p>A mobile browser game with dice, a hidden timer and a campaign against Santa. I used playtesting to adjust the difficulty across 18 parties.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<div class="gallery"><img loading="lazy" src="billeder/gift-grab.png" alt="Gift Grab board and campaign"></div>
+</article>
+<article class="card" id="space-viking">
+<div class="meta">10 / Browser game</div>
+<h3>Space Viking Attack</h3>
+<p>A browser game with six planets, upgrades and saved progress. After testing in the browser, I prepared an Android project for testing on a physical device.</p>
+<ul class="chips"><li>JavaScript</li><li>Android</li></ul>
+
+</article>
+<article class="card" id="modelfly">
+<div class="meta">11 / In development</div>
+<h3>Model aircraft game</h3>
+<p>I am building a 3D game about flying model aircraft indoors. I am tuning the controls so players can dodge enemies in tight spaces between pieces of furniture.</p>
+<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li></ul>
+
+</article>
+<article class="card" id="eventyr">
+<div class="meta">12 / Web app</div>
+<h3>Interactive storybook</h3>
+<p>Children choose equipment for a knight and shape the story. The tablet app supports Danish narration and works offline after installation.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+
+</article>
+</section>
 </main></div>
 <footer class="foot"><a href="index.html">← Back to CV</a><a href="#top">Back to top ↑</a></footer>
 </div>
