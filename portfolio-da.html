@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio · Nicolai Bjerregaard Jensen</title>
+<meta name="description" content="Projekter fra studiet og fritiden inden for AI, integrationer, apps og spil.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+<header>
+<div class="wrap">
+<div class="bar">
+<a class="identity" href="index-da.html"><img src="mig.jpg" alt="">Nicolai Bjerregaard Jensen</a>
+<div class="actions"><a href="Portfolio.html" lang="en">English</a><a href="https://github.com/nbjerre">GitHub ↗</a><a href="index-da.html">← Tilbage til CV</a></div>
+</div>
+<div class="intro">
+<div><small>Softwareudvikling & AI</small>
+<h1>Portfolio</h1>
+<p>Jeg er uddannet datamatiker med baggrund i C# og .NET. Her kan du se, hvordan jeg arbejder med AI, fra at træne en spilagent til at bygge værktøjer til mit eget udviklingsarbejde.</p></div>
+<svg viewBox="0 0 240 164" aria-hidden="true">
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#466076"/></pattern></defs>
+<rect width="240" height="164" fill="url(#grid)"/>
+<g fill="none" stroke="#52869a" stroke-width="1.6"><path d="M32 34 L117 22 L206 82"/><path d="M32 34 L117 62 L206 82"/><path d="M32 34 L117 102 L206 82"/><path d="M32 34 L117 142 L206 82"/><path d="M32 82 L117 22 L206 82"/><path d="M32 82 L117 62 L206 82"/><path d="M32 82 L117 102 L206 82"/><path d="M32 82 L117 142 L206 82"/><path d="M32 130 L117 22 L206 82"/><path d="M32 130 L117 62 L206 82"/><path d="M32 130 L117 102 L206 82"/><path d="M32 130 L117 142 L206 82"/></g>
+<path d="M32 130 117 62 206 82" fill="none" stroke="#84e5dc" stroke-width="3"/>
+<g fill="#203545" stroke="#8db5cb" stroke-width="2"><circle cx="32" cy="34" r="7"/><circle cx="32" cy="82" r="7"/><circle cx="117" cy="22" r="7"/><circle cx="117" cy="102" r="7"/><circle cx="117" cy="142" r="7"/></g>
+<g fill="#84e5dc"><circle cx="32" cy="130" r="7"/><circle cx="117" cy="62" r="9"/><circle cx="206" cy="82" r="10"/></g><circle cx="206" cy="82" r="17" stroke="#84e5dc" fill="none"/>
+</svg></div></div></header>
+<div class="wrap">
+<div class="layout">
+<aside><div class="label">Projektoversigt</div>
+<nav aria-label="Projekter">
+<a href="#kartoffelappen"><span>01</span>Kartoffelappen</a>
+<a href="#agent"><span>02</span>AI Survival Agent</a>
+<a href="#sap"><span>03</span>SAP Business One</a>
+<a href="#wear-os"><span>04</span>Elpris på uret</a>
+<a href="#budget"><span>05</span>Budget Dashboard</a>
+<a href="#madplan"><span>06</span>Madplan</a>
+<a href="#home-assistant"><span>07</span>Smart hjem som gave</a>
+<a href="#gift-grab"><span>08</span>Gift Grab</a>
+<a href="#space-viking"><span>09</span>Space Viking Attack</a>
+<a href="#eventyr"><span>10</span>Magiens Eventyrbog</a>
+<a href="#modelfly"><span>11</span>Modelfly-spillet</a>
+<a href="#video"><span>12</span>Videoprojekter</a>
+</nav></aside>
+<main>
+<article class="card" id="kartoffelappen">
+<div class="meta">01 / AI-værktøjer</div>
+<h2>Kartoffelappen</h2>
+<p>Jeg har bygget en webapp, der samler opgaver, samtaler og Git på tværs af mine projekter. Jeg bruger Claude Code og Codex fra både computer og telefon.</p>
+<p>Jeg genbruger fremgangsmåder som <strong>skills</strong> og kører faste trin med scripts. En separat agent kan gennemgå koden ud fra kravene uden at se den første agents begrundelser. Jeg eksperimenterer også med at give agenter adgang til Godot og Blender via MCP.</p>
+<p class="note"><strong>Næste forsøg</strong> · Finder en separat reviewer flere reelle fejl end agenten selv? Jeg vil måle både fejl og tokenforbrug på de samme opgaver.</p>
+<ul class="chips"><li>Python</li><li>Node.js</li><li>JavaScript</li><li>Git</li><li>MCP</li></ul>
+
+</article>
+<article class="card" id="agent">
+<div class="meta">02 / Valgfagsprojekt</div>
+<h2>AI Survival Agent</h2>
+<p>I et valgfag trænede jeg et neuralt netværk med Deep Q-Learning i PyTorch. Mit spil i Godot sender position, helbred og tid over TCP, og modellen vælger den næste bevægelse.</p>
+<p>Jeg belønnede overlevelsestid og gav straf for at tage skade. En mindre straf tæt på vægge skulle få agenten væk fra hjørnerne. Den nåede målet på <strong>30 minutter</strong> under træningen.</p>
+<p class="note"><strong>Næste forsøg</strong> · Hjælper reglen om vægge? Jeg vil sammenligne modeller trænet med og uden reglen over 100 nye runder hver.</p>
+<ul class="chips"><li>Python</li><li>PyTorch</li><li>Godot</li><li>C#</li><li>TCP</li></ul>
+<div class="source"><a href="https://github.com/nbjerre/AI-Survival-Agent">Kode og grafer ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/Scenes/SocketServer.cs#L192-L212">TCP i C# ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L65-L96">Modelinput ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L107-L188">Træning ↗</a><a href="https://github.com/nbjerre/AI-Survival-Agent/blob/4e553e4a9a6e52080924a8e41a6a0af926b567bc/Godot%20-%20Project%20Ares%20AI/usemodel.py#L202-L280">Belønning ↗</a></div><div class="gallery"><img loading="lazy" src="https://github.com/user-attachments/assets/69384406-db86-4869-bc29-9a48f215ecd5" alt="Agenten i Godot-spillet"></div>
+</article>
+<article class="card" id="sap">
+<div class="meta">03 / Afgangsprojekt</div>
+<h2>SAP Business One</h2>
+<p>Jeg arbejdede med at flytte en arbejdsgang fra en VB.NET-udvidelse i Windows til SAPs webklient. Fra en salgsordre kunne brugeren oprette, planlægge og udskrive produktionsordrer.</p>
+<p>Et C#-API gav SAPUI5 én indgang til ordredata fra Service Layer, planlægning via et separat DI API-program og samling af rapporter i én PDF.</p>
+<ul class="chips"><li>C#</li><li>ASP.NET Core Web API</li><li>SAPUI5</li><li>SAP Service Layer</li></ul>
+
+</article>
+<article class="card" id="wear-os">
+<div class="meta">04 / Wear OS</div>
+<h2>Elpris på uret</h2>
+<p>Mit OnePlus Watch 2 viser elprisen inklusive nettarif, afgifter og moms. Appen planlægger at hente priser hver sjette time. En lokal tidslinje lader urskiven skifte pris hver time, så længe der er gemte priser.</p>
+<p>Da pristjenesten svarede med HTTP 429, tilføjede jeg et loft over antal forsøg og lod appen bruge serverens Retry-After til at beregne ventetiden.</p>
+<ul class="chips"><li>Kotlin</li><li>Wear OS</li><li>WorkManager</li><li>Energi Data Service</li></ul>
+<div class="source"><a href="https://github.com/nbjerre/elpris-ur">Kildekode ↗</a><a href="https://github.com/nbjerre/elpris-ur/blob/5fc67f8ab2bfb774d4438e76832625d4230ca799/app/src/main/java/dk/kartoffel/elpris/PrisArbejder.kt#L13-L32">Baggrundsjob ↗</a><a href="https://github.com/nbjerre/elpris-ur/blob/5fc67f8ab2bfb774d4438e76832625d4230ca799/app/src/main/java/dk/kartoffel/elpris/Priser.kt#L48-L108">Netværk ↗</a><a href="https://github.com/nbjerre/elpris-ur/blob/5fc67f8ab2bfb774d4438e76832625d4230ca799/app/src/main/java/dk/kartoffel/elpris/ElprisKomplikation.kt#L30-L43">Tidslinje ↗</a></div><div class="gallery pair"><img loading="lazy" src="billeder/elpris-urskive.png" alt="Urskive med timepris"><img loading="lazy" src="billeder/elpris-liste.png" alt="Kommende timepriser"></div>
+</article>
+<article class="card" id="budget">
+<div class="meta">05 / Privatøkonomi</div>
+<h2>Budget Dashboard</h2>
+<p>Jeg sammenholder budgettet med bankposter, elforbrug og solproduktion i en lokal webapp. Bankfiler og budgetdata holdes uden for Git.</p>
+<ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
+
+</article>
+<article class="card" id="madplan">
+<div class="meta">06 / Webapp</div>
+<h2>Madplan</h2>
+<p>Appen laver en madplan og en indkøbsliste ud fra opskrifter og tilbud fra Lidl, Netto og REMA 1000. Et tilbud skal både passe til råvaren, datoen og den mængde, der skal købes.</p>
+<ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
+
+</article>
+<article class="card" id="home-assistant">
+<div class="meta">07 / Automatisering</div>
+<h2>Smart hjem som gave</h2>
+<p>Jeg satte Home Assistant op på en mini-PC med en vægtablet. Familien kan styre lys og varme direkte på en plantegning. En automatisering styrer opladningen af tabletten.</p>
+<ul class="chips"><li>Home Assistant</li><li>Debian</li><li>Docker Compose</li><li>YAML</li></ul>
+
+</article>
+<article class="card" id="gift-grab">
+<div class="meta">08 / Browserspil</div>
+<h2>Gift Grab</h2>
+<p>Et mobilvenligt pakkespil med terninger, en hemmelig timer og en kampagne mod julemanden. Jeg brugte spiltest til at justere sværhedsgraden gennem kampagnens 18 fester.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<div class="gallery"><img loading="lazy" src="billeder/gift-grab.png" alt="Spillebord og kampagne i Gift Grab"></div>
+</article>
+<article class="card" id="space-viking">
+<div class="meta">09 / Browserspil</div>
+<h2>Space Viking Attack</h2>
+<p>Et browserspil med seks planeter, opgraderinger og gemte fremskridt. Efter test i browseren har jeg gjort et Android-projekt klar til afprøvning på en fysisk telefon.</p>
+<ul class="chips"><li>JavaScript</li><li>Android</li></ul>
+
+</article>
+<article class="card" id="eventyr">
+<div class="meta">10 / Webapp</div>
+<h2>Magiens Eventyrbog</h2>
+<p>Barnet vælger udstyr til en ridder og påvirker historiens forløb. Eventyrbogen understøtter dansk oplæsning og kan bruges offline efter installation.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+
+</article>
+<article class="card" id="modelfly">
+<div class="meta">11 / Under udvikling</div>
+<h2>Modelfly-spillet</h2>
+<p>Jeg bygger et 3D-spil, hvor man flyver modelfly mellem møblerne i et hus. Lige nu finjusterer jeg styringen, så spilleren kan undvige fjender på meget lidt plads.</p>
+<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li></ul>
+
+</article>
+<details id="video" class="card">
+<summary>Videoprojekter · Python &amp; FFmpeg</summary>
+<h3>GTA Clipper &amp; Social-kartoffel</h3>
+<p>Chataktivitet bruges til at udvælge øjeblikke fra Twitch. Programmet beskærer klippene til lodret video og sender klip uden bekræftet tilladelse til manuel gennemgang.</p>
+<h3>8 Facts</h3>
+<p>Jeg samler billeder, speak og undertekster til dokumentarvideoer. En kontrolside lader mig tjekke billedlicenser og genbruge færdige dele ved rettelser.</p>
+</details>
+</main></div>
+<footer class="foot"><a href="index-da.html">← Tilbage til CV</a><a href="#top">Til toppen ↑</a></footer>
+</div>
+<script>
+const video = document.getElementById('video')
+function showProject() {
+  if (location.hash === '#video') video.open = true
+  document.querySelectorAll('nav a').forEach(link => {
+    if (link.hash === location.hash) link.setAttribute('aria-current','location')
+    else link.removeAttribute('aria-current')
+  })
+}
+window.addEventListener('hashchange', showProject)
+document.querySelector('nav a[href="#video"]').addEventListener('click', () => { video.open = true })
+showProject()
+</script>
+</body></html>
