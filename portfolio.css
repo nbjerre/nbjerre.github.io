@@ -58,3 +58,5 @@ nav h2{font-size:.87rem}
 nav a{display:block;padding:9px 0;line-height:1.4}
 }
 @media(max-width:370px){aside nav{grid-template-columns:1fr}}
+.gallery.bite a{width:46%;max-width:230px}
+.gallery.bite img{display:block;border:1px solid var(--line);border-radius:16px}
