@@ -63,7 +63,7 @@
 <p>I reuse procedures as <strong>skills</strong> and run repeatable steps with scripts. A separate agent can review code against requirements without seeing the first agent’s reasoning. I also experiment with connecting agents to Godot and Blender through MCP.</p>
 <p class="note"><strong>Next experiment</strong> · Does a separate reviewer find more genuine bugs than self-review? I plan to compare defects found and token usage on the same tasks.</p>
 <ul class="chips"><li>Python</li><li>Node.js</li><li>JavaScript</li><li>Git</li><li>MCP</li></ul>
-
+<figure class="screen"><a href="billeder/kanban.webp"><img width="1180" height="685" loading="lazy" src="billeder/kanban.webp" alt="The Kanban board with sample tasks"></a><figcaption>The Kanban board with sample tasks</figcaption></figure>
 </article>
 <article class="card" id="agent">
 <div class="meta">02 / Elective project</div>
@@ -83,7 +83,7 @@
 <p>I worked on moving a workflow from a VB.NET extension for Windows to the SAP web client. Users could create, schedule and print production orders from a sales order.</p>
 <p>A C# API gave SAPUI5 a single interface for order data from Service Layer, scheduling through a separate DI API application and merging reports into one PDF.</p>
 <ul class="chips"><li>C#</li><li>ASP.NET Core Web API</li><li>SAPUI5</li><li>SAP Service Layer</li></ul>
-
+<figure class="visual"><div class="panel sap"><div><span>01</span><strong>Sales order</strong>SAPUI5</div><div><span>02</span><strong>Order data</strong>Service Layer</div><div><span>03</span><strong>Planning</strong>DI API</div><div><span>04</span><strong>Print</strong>PDF</div></div><figcaption>From sales order to a single PDF via my C# API</figcaption></figure>
 </article>
 <article class="card" id="build-a-bite">
 <div class="meta">04 / Android</div>
@@ -91,7 +91,9 @@
 <p>I built Build-a-Bite for Android to help people put together a pizza or sandwich and see how much it might cost. Swipe across the ham to swap it for another ingredient and the estimated price updates as you go.</p>
 <p>I built the interface in React with a separate image layer for each ingredient. You can drag the layers into a new order and see the sandwich come back together. Recipes and preferences are stored on the device so the app also works offline.</p>
 <ul class="chips"><li>React</li><li>JavaScript</li><li>Android</li></ul>
-<div class="gallery bite"><a href="billeder/build-a-bite-pizza-en.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza-en.webp" alt="Pepperoni pizza with an estimated price"></a><a href="billeder/build-a-bite-layers-en.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-layers-en.webp" alt="Ham and cheese sandwich shown layer by layer"></a></div>
+<div class="gallery bite"><a href="billeder/build-a-bite-pizza-en.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza-en.webp" alt="Pepperoni pizza with an estimated price"></a><a href="billeder/build-a-bite-layers-en.webp"><img width="390" height="844" loading="lazy" id="demo" data-loop="billeder/bite-en.gif" src="billeder/build-a-bite-layers-en.webp" alt="Ham and cheese sandwich shown layer by layer"></a></div>
+<div class="demo-row"><button type="button" id="toggle-demo" aria-controls="demo" hidden>Play GIF</button>
+<span>Ham is swapped for grilled chicken and the sandwich comes together.</span></div>
 </article>
 <article class="card" id="wear-os">
 <div class="meta">05 / Wear OS</div>
@@ -106,14 +108,14 @@
 <h3>Budget Dashboard</h3>
 <p>A local web app compares my budget with bank transactions, electricity use and solar production. I keep personal data out of Git.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-
+<figure class="visual"><div class="panel budget"><div class="legend"><span>Budget</span><span>Spent</span></div><div><strong>Food</strong><div class="meter"><i style="width:96.8%"></i><span>3000 kr.</span></div><div class="meter"><i style="width:79.0%"></i><span>2450 kr.</span></div></div><div><strong>Transport</strong><div class="meter"><i style="width:58.1%"></i><span>1800 kr.</span></div><div class="meter"><i style="width:62.9%"></i><span>1950 kr.</span></div></div><div><strong>Electricity</strong><div class="meter"><i style="width:38.7%"></i><span>1200 kr.</span></div><div class="meter"><i style="width:26.5%"></i><span>820 kr.</span></div></div></div><figcaption>Sample monthly budget and spending using fictional amounts</figcaption></figure>
 </article>
 <article class="card" id="madplan">
 <div class="meta">07 / Web app</div>
 <h3>Meal planner</h3>
 <p>The app builds a meal plan and shopping list from recipes and supermarket offers. Matching ingredients to discounts also means checking dates and minimum quantities.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-
+<figure class="visual"><div class="panel madplan"><div><span>01</span><strong>Recipe</strong>Tomato soup</div><div><span>02</span><strong>Required</strong>800 g tomatoes</div><div><span>03</span><strong>Offer</strong>400 g · 8 kr.</div><div><span>04</span><strong>Shopping</strong>2 cans · 16 kr.</div></div><figcaption>Example using a fictional offer valid on the shopping date</figcaption></figure>
 </article>
 </section>
 <section class="project-group" aria-labelledby="group-2">
@@ -123,7 +125,9 @@
 <h3>Smart home setup</h3>
 <p>I installed Home Assistant on a mini PC and set up a wall tablet with an interactive floor plan for lighting and heating. An automation manages tablet charging.</p>
 <ul class="chips"><li>Home Assistant</li><li>Debian</li><li>Docker Compose</li><li>YAML</li></ul>
-
+<figure class="visual"><div class="panel home-assistant"><svg viewBox="0 0 410 282" aria-hidden="true"><rect x="4" y="4" width="402" height="274" rx="8" fill="#204357"/><path stroke="#b8d5dd" stroke-width="6" fill="none" d="M5 5H405V277H5Z M5 140H178 M178 5V70M178 112V190M178 232V277"/>
+ <path stroke="#7696a6" stroke-width="2" fill="none" d="M178 70h42a42 42 0 0 1-42 42M178 190h42a42 42 0 0 1-42 42"/>
+ <path stroke="#79dfd4" stroke-width="6" d="M36 5h94M252 277h110M405 55v78"/><g transform="translate(90 83)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Kitchen</text><text font-weight="700" font-size="26" y="22">21°</text></g><g transform="translate(90 205)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Hall</text><text font-weight="700" font-size="26" y="22">19°</text></g><g transform="translate(292 143)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Living room</text><text font-weight="700" font-size="26" y="22">22°</text></g></svg><div><strong>Living room</strong><span>22 °C</span><div class="light">Lights on</div></div></div><figcaption>Lighting and heating illustrated on a fictional floor plan</figcaption></figure>
 </article>
 <details id="video" class="card">
 <summary>09 / Video projects · Python &amp; FFmpeg</summary>
@@ -147,27 +151,41 @@
 <h3>Space Viking Attack</h3>
 <p>A browser game with six planets, upgrades and saved progress. After testing in the browser, I prepared an Android project for testing on a physical device.</p>
 <ul class="chips"><li>JavaScript</li><li>Android</li></ul>
-
+<figure class="screen"><a href="billeder/game.webp"><img width="1920" height="1080" loading="lazy" src="billeder/game.webp" alt="The first level of Space Viking Attack"></a><figcaption>The first level of Space Viking Attack</figcaption></figure>
 </article>
 <article class="card" id="modelfly">
 <div class="meta">12 / In development</div>
 <h3>Model aircraft game</h3>
 <p>I am building a 3D game about flying model aircraft indoors. I am tuning the controls so players can dodge enemies in tight spaces between pieces of furniture.</p>
 <ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li></ul>
-
+<figure class="screen"><a href="billeder/plane.webp"><img width="900" height="600" loading="lazy" src="billeder/plane.webp" alt="The first test plane, built from simple 3D shapes"></a><figcaption>The first test plane, built from simple 3D shapes</figcaption></figure>
 </article>
 <article class="card" id="eventyr">
 <div class="meta">13 / Web app</div>
 <h3>Interactive storybook</h3>
 <p>Children choose equipment for a knight and shape the story. The tablet app supports Danish narration and works offline after installation.</p>
 <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-
+<figure class="screen"><a href="billeder/book.webp"><img width="1180" height="685" loading="lazy" src="billeder/book.webp" alt="Opening scene from Magiens Eventyrbog"></a><figcaption>Opening scene from Magiens Eventyrbog</figcaption></figure>
 </article>
 </section>
 </main></div>
 <footer class="foot"><a href="index.html">← Back to CV</a><a href="#top">Back to top ↑</a></footer>
 </div>
 <script>
+const demo = document.getElementById('demo')
+const toggle = document.getElementById('toggle-demo')
+const still = demo.src
+const playLabel = toggle.textContent
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+function setDemo(playing) {
+  demo.src = playing ? demo.dataset.loop : still
+  toggle.textContent = playing ? "Stop GIF" : playLabel
+}
+toggle.hidden = false
+toggle.onclick = () => setDemo(demo.src === still)
+motion.addEventListener('change', () => setDemo(!motion.matches))
+setDemo(!motion.matches)
+
 const video = document.getElementById('video')
 function showProject() {
   if (location.hash === '#video') video.open = true

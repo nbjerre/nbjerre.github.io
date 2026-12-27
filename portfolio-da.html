@@ -63,7 +63,7 @@
 <p>Jeg genbruger fremgangsmåder som <strong>skills</strong> og kører faste trin med scripts. En separat agent kan gennemgå koden ud fra kravene uden at se den første agents begrundelser. Jeg eksperimenterer også med at give agenter adgang til Godot og Blender via MCP.</p>
 <p class="note"><strong>Næste forsøg</strong> · Finder en separat reviewer flere reelle fejl end agenten selv? Jeg vil måle både fejl og tokenforbrug på de samme opgaver.</p>
 <ul class="chips"><li>Python</li><li>Node.js</li><li>JavaScript</li><li>Git</li><li>MCP</li></ul>
-
+<figure class="screen"><a href="billeder/kanban.webp"><img width="1180" height="685" loading="lazy" src="billeder/kanban.webp" alt="Kartoffelappens kanbantavle med eksempelopgaver"></a><figcaption>Kartoffelappens kanbantavle med eksempelopgaver</figcaption></figure>
 </article>
 <article class="card" id="agent">
 <div class="meta">02 / Valgfagsprojekt</div>
@@ -83,7 +83,7 @@
 <p>Jeg arbejdede med at flytte en arbejdsgang fra en VB.NET-udvidelse i Windows til SAPs webklient. Fra en salgsordre kunne brugeren oprette, planlægge og udskrive produktionsordrer.</p>
 <p>Et C#-API gav SAPUI5 én indgang til ordredata fra Service Layer, planlægning via et separat DI API-program og samling af rapporter i én PDF.</p>
 <ul class="chips"><li>C#</li><li>ASP.NET Core Web API</li><li>SAPUI5</li><li>SAP Service Layer</li></ul>
-
+<figure class="visual"><div class="panel sap"><div><span>01</span><strong>Salgsordre</strong>SAPUI5</div><div><span>02</span><strong>Ordredata</strong>Service Layer</div><div><span>03</span><strong>Planlægning</strong>DI API</div><div><span>04</span><strong>Udskrift</strong>PDF</div></div><figcaption>Fra salgsordre til samlet PDF via mit C#-API</figcaption></figure>
 </article>
 <article class="card" id="build-a-bite">
 <div class="meta">04 / Android</div>
@@ -91,7 +91,9 @@
 <p>Jeg har udviklet Build-a-Bite til Android, så man kan sammensætte en pizza eller sandwich og se, hvad den cirka koster. Et swipe på skinken skifter den ud med en anden ingrediens, og prisen følger med.</p>
 <p>Jeg har bygget visningen i React med et separat billedlag for hver ingrediens. Det gør det muligt at trække lagene i en ny rækkefølge og samle sandwichen igen. Opskrifter og præferencer gemmes lokalt, så appen også virker offline.</p>
 <ul class="chips"><li>React</li><li>JavaScript</li><li>Android</li></ul>
-<div class="gallery bite"><a href="billeder/build-a-bite-pizza.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza.webp" alt="Pepperonipizza med prisoverslag"></a><a href="billeder/build-a-bite-layers.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-layers.webp" alt="Sandwich med skinke og ost vist lag for lag"></a></div>
+<div class="gallery bite"><a href="billeder/build-a-bite-pizza.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza.webp" alt="Pepperonipizza med prisoverslag"></a><a href="billeder/build-a-bite-layers.webp"><img width="390" height="844" loading="lazy" id="demo" data-loop="billeder/bite-da.gif" src="billeder/build-a-bite-layers.webp" alt="Sandwich med skinke og ost vist lag for lag"></a></div>
+<div class="demo-row"><button type="button" id="toggle-demo" aria-controls="demo" hidden>Afspil GIF</button>
+<span>Skinke skiftes ud med grillet kylling, og sandwichen samles.</span></div>
 </article>
 <article class="card" id="wear-os">
 <div class="meta">05 / Wear OS</div>
@@ -106,14 +108,14 @@
 <h3>Budget Dashboard</h3>
 <p>Jeg sammenholder budgettet med bankposter, elforbrug og solproduktion i en lokal webapp. Bankfiler og budgetdata holdes uden for Git.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-
+<figure class="visual"><div class="panel budget"><div class="legend"><span>Budget</span><span>Forbrug</span></div><div><strong>Mad</strong><div class="meter"><i style="width:96.8%"></i><span>3000 kr.</span></div><div class="meter"><i style="width:79.0%"></i><span>2450 kr.</span></div></div><div><strong>Transport</strong><div class="meter"><i style="width:58.1%"></i><span>1800 kr.</span></div><div class="meter"><i style="width:62.9%"></i><span>1950 kr.</span></div></div><div><strong>El</strong><div class="meter"><i style="width:38.7%"></i><span>1200 kr.</span></div><div class="meter"><i style="width:26.5%"></i><span>820 kr.</span></div></div></div><figcaption>Eksempel på en måneds budget og forbrug med fiktive beløb</figcaption></figure>
 </article>
 <article class="card" id="madplan">
 <div class="meta">07 / Webapp</div>
 <h3>Madplan</h3>
 <p>Appen laver en madplan og en indkøbsliste ud fra opskrifter og tilbud fra Lidl, Netto og REMA 1000. Et tilbud skal både passe til råvaren, datoen og den mængde, der skal købes.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-
+<figure class="visual"><div class="panel madplan"><div><span>01</span><strong>Opskrift</strong>Tomatsuppe</div><div><span>02</span><strong>Behov</strong>800 g tomater</div><div><span>03</span><strong>Tilbud</strong>400 g · 8 kr.</div><div><span>04</span><strong>Indkøb</strong>2 dåser · 16 kr.</div></div><figcaption>Regneeksempel med et fiktivt tilbud, der gælder på indkøbsdagen</figcaption></figure>
 </article>
 </section>
 <section class="project-group" aria-labelledby="group-2">
@@ -123,7 +125,9 @@
 <h3>Smart hjem som gave</h3>
 <p>Jeg satte Home Assistant op på en mini-PC med en vægtablet. Familien kan styre lys og varme direkte på en plantegning. En automatisering styrer opladningen af tabletten.</p>
 <ul class="chips"><li>Home Assistant</li><li>Debian</li><li>Docker Compose</li><li>YAML</li></ul>
-
+<figure class="visual"><div class="panel home-assistant"><svg viewBox="0 0 410 282" aria-hidden="true"><rect x="4" y="4" width="402" height="274" rx="8" fill="#204357"/><path stroke="#b8d5dd" stroke-width="6" fill="none" d="M5 5H405V277H5Z M5 140H178 M178 5V70M178 112V190M178 232V277"/>
+ <path stroke="#7696a6" stroke-width="2" fill="none" d="M178 70h42a42 42 0 0 1-42 42M178 190h42a42 42 0 0 1-42 42"/>
+ <path stroke="#79dfd4" stroke-width="6" d="M36 5h94M252 277h110M405 55v78"/><g transform="translate(90 83)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Køkken</text><text font-weight="700" font-size="26" y="22">21°</text></g><g transform="translate(90 205)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Entré</text><text font-weight="700" font-size="26" y="22">19°</text></g><g transform="translate(292 143)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Stue</text><text font-weight="700" font-size="26" y="22">22°</text></g></svg><div><strong>Stue</strong><span>22 °C</span><div class="light">Lys tændt</div></div></div><figcaption>Illustration af lys og varme på en fiktiv plantegning</figcaption></figure>
 </article>
 <details id="video" class="card">
 <summary>09 / Videoprojekter · Python &amp; FFmpeg</summary>
@@ -147,27 +151,41 @@
 <h3>Space Viking Attack</h3>
 <p>Et browserspil med seks planeter, opgraderinger og gemte fremskridt. Efter test i browseren har jeg gjort et Android-projekt klar til afprøvning på en fysisk telefon.</p>
 <ul class="chips"><li>JavaScript</li><li>Android</li></ul>
-
+<figure class="screen"><a href="billeder/game.webp"><img width="1920" height="1080" loading="lazy" src="billeder/game.webp" alt="Første bane i Space Viking Attack"></a><figcaption>Første bane i Space Viking Attack</figcaption></figure>
 </article>
 <article class="card" id="modelfly">
 <div class="meta">12 / Under udvikling</div>
 <h3>Modelfly-spillet</h3>
 <p>Jeg bygger et 3D-spil, hvor man flyver modelfly mellem møblerne i et hus. Lige nu finjusterer jeg styringen, så spilleren kan undvige fjender på meget lidt plads.</p>
 <ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li></ul>
-
+<figure class="screen"><a href="billeder/plane.webp"><img width="900" height="600" loading="lazy" src="billeder/plane.webp" alt="Det første testfly, bygget af simple 3D-former"></a><figcaption>Det første testfly, bygget af simple 3D-former</figcaption></figure>
 </article>
 <article class="card" id="eventyr">
 <div class="meta">13 / Webapp</div>
 <h3>Magiens Eventyrbog</h3>
 <p>Barnet vælger udstyr til en ridder og påvirker historiens forløb. Eventyrbogen understøtter dansk oplæsning og kan bruges offline efter installation.</p>
 <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-
+<figure class="screen"><a href="billeder/book.webp"><img width="1180" height="685" loading="lazy" src="billeder/book.webp" alt="Første opslag i Magiens Eventyrbog"></a><figcaption>Første opslag i Magiens Eventyrbog</figcaption></figure>
 </article>
 </section>
 </main></div>
 <footer class="foot"><a href="index-da.html">← Tilbage til CV</a><a href="#top">Til toppen ↑</a></footer>
 </div>
 <script>
+const demo = document.getElementById('demo')
+const toggle = document.getElementById('toggle-demo')
+const still = demo.src
+const playLabel = toggle.textContent
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+function setDemo(playing) {
+  demo.src = playing ? demo.dataset.loop : still
+  toggle.textContent = playing ? "Stop GIF" : playLabel
+}
+toggle.hidden = false
+toggle.onclick = () => setDemo(demo.src === still)
+motion.addEventListener('change', () => setDemo(!motion.matches))
+setDemo(!motion.matches)
+
 const video = document.getElementById('video')
 function showProject() {
   if (location.hash === '#video') video.open = true
