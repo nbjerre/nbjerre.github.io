@@ -6,14 +6,22 @@
 <title>Portfolio · Nicolai Bjerregaard Jensen</title>
 <meta name="description" content="Projekter fra studiet og fritiden inden for AI, integrationer, apps og spil.">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="portfolio-v2.css?v=dd7a783170">
+<style>
+/* Keep intrinsic media dimensions inside each card even with a missing stylesheet. */
+article,article a,article figure,article .gallery{min-width:0;max-width:100%}
+article figure{margin-inline:auto}
+article img,article svg{max-width:100%;height:auto}
+article .bite{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%}
+article .bite img{display:block;width:100%}
+</style>
 </head>
 <body id="top">
 <header>
 <div class="wrap">
 <div class="bar">
 <a class="identity" href="index-da.html"><img src="billeder/nicolai-studio.webp" alt="">Nicolai Bjerregaard Jensen</a>
-<div class="actions"><a href="Portfolio.html" lang="en">English</a><a href="https://github.com/nbjerre">GitHub ↗</a><a href="index-da.html">← Tilbage til CV</a></div>
+<div class="actions"><a href="Portfolio.html?v=media2" lang="en">English</a><a href="https://github.com/nbjerre">GitHub ↗</a><a href="index-da.html">← Tilbage til CV</a></div>
 </div>
 <div class="intro">
 <div><small>Softwareudvikling & AI</small>
@@ -83,7 +91,7 @@
 <p>Jeg arbejdede med at flytte en arbejdsgang fra en VB.NET-udvidelse i Windows til SAPs webklient. Fra en salgsordre kunne brugeren oprette, planlægge og udskrive produktionsordrer.</p>
 <p>Et C#-API gav SAPUI5 én indgang til ordredata fra Service Layer, planlægning via et separat DI API-program og samling af rapporter i én PDF.</p>
 <ul class="chips"><li>C#</li><li>ASP.NET Core Web API</li><li>SAPUI5</li><li>SAP Service Layer</li></ul>
-<figure class="visual"><div class="panel sap"><div><span>01</span><strong>Salgsordre</strong>SAPUI5</div><div><span>02</span><strong>Ordredata</strong>Service Layer</div><div><span>03</span><strong>Planlægning</strong>DI API</div><div><span>04</span><strong>Udskrift</strong>PDF</div></div><figcaption>Fra salgsordre til samlet PDF via mit C#-API</figcaption></figure>
+<figure class="screen"><a href="billeder/sap-da.svg"><img width="640" height="320" loading="lazy" src="billeder/sap-da.svg" alt="Fra salgsordre til samlet PDF via mit C#-API"></a><figcaption>Fra salgsordre til samlet PDF via mit C#-API</figcaption></figure>
 </article>
 <article class="card" id="build-a-bite">
 <div class="meta">04 / Android</div>
@@ -91,9 +99,8 @@
 <p>Jeg har udviklet Build-a-Bite til Android, så man kan sammensætte en pizza eller sandwich og se, hvad den cirka koster. Et swipe på skinken skifter den ud med en anden ingrediens, og prisen følger med.</p>
 <p>Jeg har bygget visningen i React med et separat billedlag for hver ingrediens. Det gør det muligt at trække lagene i en ny rækkefølge og samle sandwichen igen. Opskrifter og præferencer gemmes lokalt, så appen også virker offline.</p>
 <ul class="chips"><li>React</li><li>JavaScript</li><li>Android</li></ul>
-<div class="gallery bite"><a href="billeder/build-a-bite-pizza.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza.webp" alt="Pepperonipizza med prisoverslag"></a><a href="billeder/build-a-bite-layers.webp"><img width="390" height="844" loading="lazy" id="demo" data-loop="billeder/bite-da.gif" src="billeder/build-a-bite-layers.webp" alt="Sandwich med skinke og ost vist lag for lag"></a></div>
-<div class="demo-row"><button type="button" id="toggle-demo" aria-controls="demo" hidden>Afspil GIF</button>
-<span>Skinke skiftes ud med grillet kylling, og sandwichen samles.</span></div>
+<div class="gallery bite"><a href="billeder/build-a-bite-pizza.webp"><img width="390" height="844" loading="lazy" src="billeder/build-a-bite-pizza.webp" alt="Pepperonipizza med prisoverslag"></a><a href="billeder/bite-da.gif"><img width="294" height="636" id="demo" data-still="billeder/build-a-bite-layers.webp" src="billeder/bite-da.gif" alt="Skinke skiftes ud med kylling, og sandwichen samles"></a></div>
+<div class="demo-row"><button type="button" id="toggle-demo" aria-controls="demo" hidden>Stop animation</button></div>
 </article>
 <article class="card" id="wear-os">
 <div class="meta">05 / Wear OS</div>
@@ -108,14 +115,14 @@
 <h3>Budget Dashboard</h3>
 <p>Jeg sammenholder budgettet med bankposter, elforbrug og solproduktion i en lokal webapp. Bankfiler og budgetdata holdes uden for Git.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-<figure class="visual"><div class="panel budget"><div class="legend"><span>Budget</span><span>Forbrug</span></div><div><strong>Mad</strong><div class="meter"><i style="width:96.8%"></i><span>3000 kr.</span></div><div class="meter"><i style="width:79.0%"></i><span>2450 kr.</span></div></div><div><strong>Transport</strong><div class="meter"><i style="width:58.1%"></i><span>1800 kr.</span></div><div class="meter"><i style="width:62.9%"></i><span>1950 kr.</span></div></div><div><strong>El</strong><div class="meter"><i style="width:38.7%"></i><span>1200 kr.</span></div><div class="meter"><i style="width:26.5%"></i><span>820 kr.</span></div></div></div><figcaption>Eksempel på en måneds budget og forbrug med fiktive beløb</figcaption></figure>
+<figure class="screen"><a href="billeder/budget-da.svg"><img width="640" height="320" loading="lazy" src="billeder/budget-da.svg" alt="Eksempel med fiktive beløb for én måned"></a><figcaption>Eksempel med fiktive beløb for én måned</figcaption></figure>
 </article>
 <article class="card" id="madplan">
 <div class="meta">07 / Webapp</div>
 <h3>Madplan</h3>
 <p>Appen laver en madplan og en indkøbsliste ud fra opskrifter og tilbud fra Lidl, Netto og REMA 1000. Et tilbud skal både passe til råvaren, datoen og den mængde, der skal købes.</p>
 <ul class="chips"><li>Node.js</li><li>JavaScript</li></ul>
-<figure class="visual"><div class="panel madplan"><div><span>01</span><strong>Opskrift</strong>Tomatsuppe</div><div><span>02</span><strong>Behov</strong>800 g tomater</div><div><span>03</span><strong>Tilbud</strong>400 g · 8 kr.</div><div><span>04</span><strong>Indkøb</strong>2 dåser · 16 kr.</div></div><figcaption>Regneeksempel med et fiktivt tilbud, der gælder på indkøbsdagen</figcaption></figure>
+<figure class="screen"><a href="billeder/madplan-da.svg"><img width="640" height="320" loading="lazy" src="billeder/madplan-da.svg" alt="Eksempel på et tilbud til en opskrift med 800 g tomater"></a><figcaption>Eksempel på et tilbud til en opskrift med 800 g tomater</figcaption></figure>
 </article>
 </section>
 <section class="project-group" aria-labelledby="group-2">
@@ -125,9 +132,7 @@
 <h3>Smart hjem som gave</h3>
 <p>Jeg satte Home Assistant op på en mini-PC med en vægtablet. Familien kan styre lys og varme direkte på en plantegning. En automatisering styrer opladningen af tabletten.</p>
 <ul class="chips"><li>Home Assistant</li><li>Debian</li><li>Docker Compose</li><li>YAML</li></ul>
-<figure class="visual"><div class="panel home-assistant"><svg viewBox="0 0 410 282" aria-hidden="true"><rect x="4" y="4" width="402" height="274" rx="8" fill="#204357"/><path stroke="#b8d5dd" stroke-width="6" fill="none" d="M5 5H405V277H5Z M5 140H178 M178 5V70M178 112V190M178 232V277"/>
- <path stroke="#7696a6" stroke-width="2" fill="none" d="M178 70h42a42 42 0 0 1-42 42M178 190h42a42 42 0 0 1-42 42"/>
- <path stroke="#79dfd4" stroke-width="6" d="M36 5h94M252 277h110M405 55v78"/><g transform="translate(90 83)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Køkken</text><text font-weight="700" font-size="26" y="22">21°</text></g><g transform="translate(90 205)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Entré</text><text font-weight="700" font-size="26" y="22">19°</text></g><g transform="translate(292 143)" text-anchor="middle" fill="white"><text font-size="18" y="-10">Stue</text><text font-weight="700" font-size="26" y="22">22°</text></g></svg><div><strong>Stue</strong><span>22 °C</span><div class="light">Lys tændt</div></div></div><figcaption>Illustration af lys og varme på en fiktiv plantegning</figcaption></figure>
+<figure class="screen"><a href="billeder/home-da.svg"><img width="640" height="320" loading="lazy" src="billeder/home-da.svg" alt="Lys og temperatur på en fiktiv plantegning"></a><figcaption>Lys og temperatur på en fiktiv plantegning</figcaption></figure>
 </article>
 <details id="video" class="card">
 <summary>09 / Videoprojekter · Python &amp; FFmpeg</summary>
@@ -174,17 +179,14 @@
 <script>
 const demo = document.getElementById('demo')
 const toggle = document.getElementById('toggle-demo')
-const still = demo.src
-const playLabel = toggle.textContent
-const motion = matchMedia('(prefers-reduced-motion: reduce)')
-function setDemo(playing) {
-  demo.src = playing ? demo.dataset.loop : still
-  toggle.textContent = playing ? "Stop GIF" : playLabel
-}
+const animation = demo.src
+const stopLabel = toggle.textContent
 toggle.hidden = false
-toggle.onclick = () => setDemo(demo.src === still)
-motion.addEventListener('change', () => setDemo(!motion.matches))
-setDemo(!motion.matches)
+toggle.addEventListener('click', () => {
+  const stop = demo.src === animation
+  demo.src = stop ? demo.dataset.still : animation
+  toggle.textContent = stop ? "Afspil animation" : stopLabel
+})
 
 const video = document.getElementById('video')
 function showProject() {
